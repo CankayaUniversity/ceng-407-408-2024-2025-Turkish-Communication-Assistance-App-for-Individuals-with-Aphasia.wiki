@@ -10,7 +10,7 @@ The application further enriches user experience by providing personalized featu
 [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Turkish-Communication-Assistance-App-for-Individuals-with-Aphasia/wiki/Software-Requirements-Specification-(SRS))
 
 
-##Website
+## Website
 https://apphasia5.godaddysites.com
 
 ## Team
