@@ -18,3 +18,7 @@ https://apphasia5.godaddysites.com
 * Emin Barış PORTAKAL - 202011028
 * Emre Buğrahan YAŞAR - 202028021
 * Mesude GÖKPINAR     - 202028016
+
+## Advisers
+* Hayri SEVER
+* Sevgi KOYUNCU TUNÇ
