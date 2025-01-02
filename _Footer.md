@@ -19,6 +19,6 @@ https://apphasia5.godaddysites.com
 * Emre Buğrahan YAŞAR - 202028021
 * Mesude GÖKPINAR     - 202028016
 
-## Advisers
+## Advisors
 * Hayri SEVER
 * Sevgi KOYUNCU TUNÇ
