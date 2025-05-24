@@ -13,7 +13,7 @@ The application further enriches user experience by providing personalized featu
 
 [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Turkish-Communication-Assistance-App-for-Individuals-with-Aphasia/wiki/Software-Design-Description-‐-SDD)
 
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Turkish-Communication-Assistance-App-for-Individuals-with-Aphasia/wiki/Project-Report)
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Turkish-Communication-Assistance-App-for-Individuals-with-Aphasia/wiki/EDITED-Last-Project-Report-CENG408)
 
 ## Website
 https://apphasia5.godaddysites.com
