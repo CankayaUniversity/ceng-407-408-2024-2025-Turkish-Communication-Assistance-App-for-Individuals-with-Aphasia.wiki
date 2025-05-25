@@ -1018,6 +1018,32 @@ Test Case Development | May7 | May 9
 Execution (Unit + UI) | May 9 | May 12
 Final Reporting | May 12 | May 15
 
+<h2><span lang=EN-US>Test Plan<o:p></o:p></span></h2>
+
+Test Case ID | Test Scenario | Type | Description | Expected Result | Status
+-- | -- | -- | -- | -- | --
+TP-001 | Login with Apple/Google | Functional | User should be able to log in via Apple/Google | Success login | Pass
+TP-002 | Add Routine Task | Functional | User should be able to add daily routine task | Task added successfully | Pass
+TP-003 | Mark Task as Completed | Functional | User clicks on a task to mark it complete | Task turns green | Pass
+TP-004 | Drawing Page Accessibility | UI/UX | User should be able to draw and erase freely | Canvas responds in real time | Pass
+TP-005 | Exercise Feedback Response | Functional | User performs picture matching | Immediate feedback shown | Pass
+TP-006 | Call Caregiver Button | Functional | User presses "Bakıcı Çağır" button | Feedback popup appears | Pass
+TP-007 | Offline Functionality | Non-Functional | Use app without internet | App works fully offline | Pass
+TP-008 | Voice Output for Routine | Accessibility | Clicking a routine triggers voice output | Audio plays correctly | Pass
+
+<h2><span lang=EN-US>Test Result<o:p></o:p></span></h2>
+
+Result ID | Feature Tested | Device | Test Description | Result | Date
+-- | -- | -- | -- | -- | --
+TR-001 | Login | iPhone 15 Pro Max | User logged in with Apple ID | Success | 2025-05-15
+TR-002 | Routine Add | iPad 10th Gen | Routine task 'Drink Water' added | Success | 2025-05-15
+TR-003 | Routine Voice Output | iPhone 15 Pro Max | Audio output played after tapping task | Success | 2025-05-15
+TR-004 | Drawing | iPad 10th Gen | User drew shapes and used eraser | Success | 2025-05-16
+TR-005 | Picture Matching | iPhone 15 Pro Max | User received correct/incorrect feedback | Success | 2025-05-16
+TR-006 | Call Caregiver | iPad 10th Gen | Button triggered caregiver alert popup | Success | 2025-05-17
+TR-007 | Offline Use | iPhone 15 Pro Max | Tested all core functions offline | Success | 2025-05-17
+TR-008 | Content Customization | iPad 10th Gen | User added and removed custom images | Success | 2025-05-17
+
 
 
 <h2><span lang=EN-US>15. RISKS AND CONTINGENCIES<o:p></o:p></span></h2>
