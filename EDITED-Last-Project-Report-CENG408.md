@@ -1,3 +1,4 @@
-## Project Report Link EDITED
+## Project Report Link EDITED with test plans and test results
 
-[latest report.pdf](https://github.com/user-attachments/files/20422757/latest.report.pdf)
+
+[bitirme rapor son.pdf](https://github.com/user-attachments/files/20432651/bitirme.rapor.son.pdf)
